@@ -1,0 +1,8 @@
+*
+!.gitignore
+!.clang-format
+!Makefile
+!scripts/
+!*.sh
+!src/
+!*.c
